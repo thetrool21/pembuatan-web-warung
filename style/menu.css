@@ -1,0 +1,102 @@
+body {
+    margin: 0;
+    font-family: sans-serif;
+    background: #f5f5f5;
+}
+
+.hero {
+    position: relative;
+    height: 300px;
+    overflow: hidden;
+
+    background-image: url('../img/dapur-resto-sederhana.webp');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* overlay di tengah */
+.hero .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    background: rgba(127, 255, 212, 0.692); /* aquamarine transparan */
+    z-index: 1;
+}
+
+/* teks paling atas */
+.hero h1 {
+    position: relative;
+    z-index: 2; /* WAJIB lebih tinggi dari overlay */
+
+    color: yellow;
+    font-size: xxx-large;
+    text-align: center;
+
+    top: 100px;
+}
+
+/* CARDS */
+.cards {
+    display:grid;
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    flex: 1;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+/* FULLSCREEN */
+.fullscreen {
+    display:none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
+    background: rgba(0,0,0,0.9);
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+.fullscreen img {
+    width: 25em;
+    max-height: 90%;
+    border-radius: 10px;
+}
+
+.fullscreen .close {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+#fullscreen-deskripsion {
+    color: white;
+    margin-top: 15px;
+    text-align: center;
+    width: 30em;
+    line-height: 27px;
+    font-size: 20px;
+}
+
+.card-desc {
+    display: none;
+}
