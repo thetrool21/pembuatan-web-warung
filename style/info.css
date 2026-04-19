@@ -1,0 +1,63 @@
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    padding: 40px 20px;
+    background-color: #f9fafb;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    width: 22em;
+    padding: 24px;
+    transition: all 0.25s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 30px rgba(0,0,0,0.12);
+}
+
+.card h3 { 
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    background:#3adeff;
+    color: #00809a;
+
+    padding: 12px 16px;
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 16px;
+    margin-bottom: 16px;
+}
+
+.card p {
+    color: #374151;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+.map-section {
+    margin-top: 40px;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.map-section h3 {
+    font-size: 20px;
+    margin-bottom: 16px;
+    color: #00809a;
+}
+
+.map-container {
+    max-width: 900px;
+    margin: 0 auto;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
