@@ -61,3 +61,29 @@
     overflow: hidden;
     box-shadow: 0 10px 25px rgba(0,0,0,0.1);
 }
+.nav-left img{
+    width: 200px;
+    border: none;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    font-size: large;
+    align-items: center;
+    background-color: white;
+}
+.nav-right a{
+    color: rgba(0, 0, 0, 0.726);
+    text-decoration: none;
+    margin: 20px;
+    transition: 0.5s;
+    font-style: oblique;
+}
+.nav-right a:hover{
+    color: orangered;
+    transition: 0.5s;
+    background-color: rgb(232, 232, 232);
+    padding: 40px;
+    border-radius: 30px;
+    font-size: 24px;
+}
